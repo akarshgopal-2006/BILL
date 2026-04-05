@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valyachan's Restaurant & Bakers - Quotation</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+            background-color: #f0f2f5;
+            color: #000;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 50px 40px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+            border: 1px solid #ddd;
+        }
+
+        .logo-section {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .logo-section img {
+            max-height: 90px;
+            object-fit: contain;
+        }
+
+        .top-section {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 25px;
+        }
+
+        .left-col {
+            width: 35%;
+            font-size: 13px;
+            line-height: 1.4;
+        }
+
+        .center-col {
+            width: 30%;
+            text-align: center;
+        }
+
+        .right-col {
+            width: 35%;
+            text-align: right;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        .quotation-title {
+            font-size: 22px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 15px;
+        }
+
+        .bold {
+            font-weight: 700;
+        }
+
+        .event-details {
+            text-align: center;
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+
+        table, th, td {
+            border: 1px solid #222;
+        }
+
+        th, td {
+            padding: 10px 8px;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        th {
+            background-color: #f7f7f7;
+            font-weight: 700;
+        }
+
+        .text-left {
+            text-align: left;
+        }
+
+        .text-right {
+            text-align: right;
+        }
+
+        .totals-row td {
+            font-weight: 700;
+        }
+
+        .grand-total {
+            font-size: 15px;
+        }
+
+        .footer-section {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 35px;
+        }
+
+        .terms {
+            font-size: 12px;
+            line-height: 1.5;
+            width: 55%;
+        }
+
+        .signature {
+            text-align: center;
+            width: 40%;
+            font-size: 13px;
+            position: relative;
+        }
+
+        .signature-box {
+            border: 1px solid #aaa;
+            height: 50px;
+            width: 140px;
+            margin: 0 auto 15px;
+            transform: rotate(-3deg);
+        }
+
+        .signature-line {
+            border-top: 1px solid #222;
+            width: 220px;
+            margin: 0 auto 5px;
+        }
+
+        .contact-footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .contact-footer span {
+            margin: 0 10px;
+        }
+        
+        .separator {
+            font-weight: normal;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container" contenteditable="true">
+    <div class="logo-section" contenteditable="false">
+        <img src="logo.png" alt="Valyachan's Restaurant & Bakers Logo" style="max-height: 120px; width: auto; display: block; margin: 0 auto;">
+    </div>
+    
+    <div class="top-section">
+        <div class="left-col">
+            <span class="bold">Bill To:</span><br>
+            <span class="bold">IDENTITY PRIVATE LIMITED</span><br>
+            #232, 1st Floor, 18th A Main, HAL 2nd Stage<br>
+            Kochi, Ernakulam, Kerala<br>
+            Kerala-682001, India<br>
+            GSTIN/UIN: 32AAEC1117M1ZH<br>
+            <span class="bold">State:</span> Kerala
+        </div>
+        <div class="center-col">
+            <div class="quotation-title">QUOTATION</div>
+        </div>
+        <div class="right-col">
+            <div><span class="bold">Quotation ID:</span> VLY-2026-001</div>
+            <div><span class="bold">Event Date:</span> April 6, 2026</div>
+        </div>
+    </div>
+
+    <div class="event-details">
+        Event: BUILD WITH AI HACKATHON
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th width="8%">S.No.</th>
+                <th width="42%" class="text-left">Item Description</th>
+                <th width="15%">Unit Price (₹)</th>
+                <th width="15%">Quantity (Pax)</th>
+                <th width="20%">Total Amount (₹)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td class="text-left">Appam</td>
+                <td>15</td>
+                <td>130</td>
+                <td>1,950/-</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td class="text-left">Chicken</td>
+                <td>120</td>
+                <td>130</td>
+                <td>15,600/-</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td class="text-left">Water</td>
+                <td>6</td>
+                <td>130</td>
+                <td>780/-</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td class="text-left">Tea and Samusa</td>
+                <td>30</td>
+                <td>130</td>
+                <td>3,900/-</td>
+            </tr>
+            <tr class="totals-row">
+                <td colspan="4" class="text-right">Subtotal:</td>
+                <td>₹ 22,230/-</td>
+            </tr>
+            <tr class="totals-row">
+                <td colspan="4" class="text-right">[Tax/GST (If Applicable)]:</td>
+                <td>-</td>
+            </tr>
+            <tr class="totals-row grand-total">
+                <td colspan="4" class="text-right">Grand Total Amount:</td>
+                <td>₹ 22,230/-</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="footer-section">
+        <div class="terms">
+            <div class="bold" style="margin-bottom: 5px;">Payment Terms & Conditions</div>
+            1. 40% advance to confirm booking.<br>
+            2. Remaining balance to be cleared on event day.<br>
+            3. Prices inclusive of all applicable service charges unless stated.<br>
+            4. Quotation valid for 15 days from date of issue.
+        </div>
+        <div class="signature">
+            <div class="signature-box"></div>
+            <div class="signature-line"></div>
+            Authorized Signature<br>
+            For VALYACHAN'S RESTAURANT & BAKERS
+        </div>
+    </div>
+
+    <div class="contact-footer">
+        <span>Email: [Insert Contact Email]</span>
+        <span class="separator">|</span>
+        <span>Phone: 09495330747</span>
+    </div>
+</div>
+
+</body>
+</html>
